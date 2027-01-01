@@ -9,7 +9,7 @@
 ## Your first message
 
 ```sh
-npx @galantis/cli
+npx @galantis/engine-cli
 ```
 
 It signs you in, puts a sandbox key in your project and sends a test message. That message reaches nobody.
