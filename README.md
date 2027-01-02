@@ -6,6 +6,14 @@
 
 [Documentation](https://www.galantis.com/engine/docs) · [Get an API key](https://console.engine.galantis.com/sign-up) · [Pricing](https://www.galantis.com/engine/pricing) · [Status](https://www.galantis.com/engine/status)
 
+## Try it on your own machine
+
+```sh
+npx mocksend run -- npm run dev
+```
+
+[Mocksend](https://github.com/GalantisHQ/galantis-engine-mocksend) shows the email and WhatsApp messages of your app on your own screen. Read the code, tap a button, write back as the customer. No account and no key.
+
 ## Your first message
 
 ```sh
@@ -20,7 +28,12 @@ It signs you in, puts a sandbox key in your project and sends a test message. Th
 | --- | --- |
 | Node.js | [galantis](https://www.npmjs.com/package/galantis), at npm |
 | PHP, Laravel, Symfony | [galantis-engine-php](https://github.com/GalantisHQ/galantis-engine-php) |
-| Next.js | [galantis-engine-nextjs-starter](https://github.com/GalantisHQ/galantis-engine-nextjs-starter) |
+| Python, Django | [galantis](https://pypi.org/project/galantis/), at PyPI |
+| Go | [galantis-engine-go](https://github.com/GalantisHQ/galantis-engine-go) |
+| Ruby, Rails | [galantis-engine-ruby](https://github.com/GalantisHQ/galantis-engine-ruby) |
+| Next.js, an app to start from | [galantis-engine-nextjs-starter](https://github.com/GalantisHQ/galantis-engine-nextjs-starter) |
+| Next.js, sign-in and password reset for your own app | [galantis-engine-blocks](https://github.com/GalantisHQ/galantis-engine-blocks) |
+| Better Auth | [galantis-engine-better-auth](https://github.com/GalantisHQ/galantis-engine-better-auth) |
 | Nodemailer | [galantis-engine-nodemailer](https://github.com/GalantisHQ/galantis-engine-nodemailer) |
 | Claude Code, Codex, Cursor, Gemini CLI | [galantis-engine-plugin](https://github.com/GalantisHQ/galantis-engine-plugin) |
 | AI SDK | [galantis-engine-ai-sdk](https://github.com/GalantisHQ/galantis-engine-ai-sdk) |
